@@ -40,3 +40,7 @@ Software engineering student at the Faculty of Computers and Information, Mansou
 ## 📊 GitHub Stats
 
 ![Ahmed's GitHub stats](https://github-readme-stats.vercel.app/api?username=ahmedyasser-swe&theme=dark&show_icons=true&hide_border=true&include_all_commits=false&count_private=false)
+
+---
+
+![Profile views](https://komarev.com/ghpvc/?username=ahmedyasser-swe&color=brightgreen&style=flat-square)
