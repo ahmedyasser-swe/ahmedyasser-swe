@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Ahmed Yasser
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmedyasser-swe) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahm169206@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ahmedprotofolio.vercel.app/) [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ahmedyasser.911)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmedyasser-swe) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahm169206@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ahmedprotofolio.vercel.app/) [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ahmedyasser.911) [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/ahmedyasser911)
 
 Software engineering student at the Faculty of Computers and Information, Mansoura University. I'm learning backend development with Node.js and Express, and I build small web apps to practice what I learn.
 
@@ -25,6 +25,7 @@ Software engineering student at the Faculty of Computers and Information, Mansou
 - LinkedIn: https://www.linkedin.com/in/ahmedyasser-swe
 - Email: ahm169206@gmail.com
 - Instagram: https://www.instagram.com/ahmedyasser.911
+- WhatsApp: https://wa.me/ahmedyasser911
 
 ## 📊 GitHub Stats
 
