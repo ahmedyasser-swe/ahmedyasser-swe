@@ -1,11 +1,16 @@
 # Ahmed Yasser Attia
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ahmedyasser-swe&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+  <a href="https://github.com/ahmedyasser-swe?tab=followers"><img src="https://img.shields.io/github/followers/ahmedyasser-swe?style=flat&logo=github&label=Followers" alt="Followers" /></a>
+</p>
+
 **Aspiring backend developer · JavaScript · Node.js · Express**<br>
 Faculty of Computers and Information, Mansoura University
 
 ## About
 
-I'm a software engineering student at FCIS Mansoura, working toward backend development. I build web apps end to end, from the interface down to the data: React and Vite on the front, Supabase for Postgres and authentication, deployed on Vercel. My faculty training covers Node.js, Express and REST APIs, and I'm working through MongoDB, TypeScript and Docker next.
+I'm a software engineering student at FCIS Mansoura, working toward backend development. I build web apps end to end, from the interface down to the data: React and Vite on the front, Supabase for Postgres and authentication, deployed on Vercel. I work with Node.js, Express, REST APIs and SQL on the backend, and I'm working through MongoDB, TypeScript and Docker next.
 
 ## Stack
 
@@ -28,6 +33,20 @@ I'm a software engineering student at FCIS Mansoura, working toward backend deve
 | **[IRON TRACK](https://github.com/ahmedyasser-swe/Gym-Tracker-Pro)** · [live](https://gym-tracker-pro-eight.vercel.app) | Gym planner and set tracker that installs as an app. Accounts with password reset, a weekly plan or one of six ready-made splits, 42 exercises with animations cached offline, English and Arabic interface. | React, Vite, Supabase, PWA, Vercel |
 | **[GYM-AHMED-YASSER](https://github.com/ahmedyasser-swe/GYM-AHMED-YASSER)** · [live](https://gym-ahmed-yasser.vercel.app) | The first version of the same idea: my own two-day program in a single HTML file, weights saved in the browser. | HTML, CSS, JavaScript, LocalStorage |
 | **Portfolio site** · [live](https://ahmedprotofolio.vercel.app/) | One page in English and Arabic that pulls my repositories from the GitHub API and shows their READMEs. | HTML, CSS, JavaScript, GitHub API |
+
+## GitHub stats
+
+<p align="center">
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=ahmedyasser-swe&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170" alt="GitHub stats" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=ahmedyasser-swe&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ahmedyasser-swe&theme=tokyonight&hide_border=true" height="170" alt="GitHub streak" />
+</p>
 
 ## Connect
 
