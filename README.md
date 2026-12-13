@@ -24,7 +24,7 @@ I'm a software engineering student at FCIS Mansoura, working toward backend deve
 ## GitHub stats
 
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=ahmedyasser-swe&show_icons=true&theme=radical&border_radius=12&count_private=true&card_width=400" height="180" alt="GitHub stats" /> <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=ahmedyasser-swe&layout=donut&theme=radical&border_radius=12&card_width=400" height="180" alt="Top languages" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=ahmedyasser-swe&show_icons=true&theme=radical&border_radius=12&count_private=true" height="170" alt="GitHub stats" /> <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=ahmedyasser-swe&layout=donut&theme=radical&border_radius=12" height="170" alt="Top languages" />
 </p>
 
 <p align="center">
