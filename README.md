@@ -24,11 +24,11 @@ I'm a software engineering student at FCIS Mansoura, working toward backend deve
 ## GitHub stats
 
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=ahmedyasser-swe&show_icons=true&theme=radical&border_radius=20&count_private=true&card_width=490" height="190" alt="GitHub stats" /> <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=ahmedyasser-swe&layout=donut&theme=radical&border_radius=20&card_width=490" height="190" alt="Top languages" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=ahmedyasser-swe&show_icons=true&theme=radical&border_radius=12&count_private=true&card_width=400" height="180" alt="GitHub stats" /> <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=ahmedyasser-swe&layout=donut&theme=radical&border_radius=12&card_width=400" height="180" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=ahmedyasser-swe&theme=radical&border_radius=20&card_width=1000" height="190" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=ahmedyasser-swe&theme=radical&border_radius=12&card_width=1000" alt="GitHub streak" />
 </p>
 
 ## Connect
