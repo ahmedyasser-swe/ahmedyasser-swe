@@ -14,19 +14,6 @@
 
 I'm a software engineering student at FCIS Mansoura, working toward backend development. I build web apps end to end, from the interface down to the data: React and Vite on the front, Supabase for Postgres and authentication, deployed on Vercel. I work with Node.js, Express, REST APIs and SQL on the backend, and I'm working through MongoDB, TypeScript and Docker next.
 
-<p align="center">
-  <b>Aspiring backend developer</b> · JavaScript · Node.js · Express<br>
-  Faculty of Computers and Information, Mansoura University, Egypt
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ahmedyasser-swe&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-  <a href="https://github.com/ahmedyasser-swe?tab=followers"><img src="https://img.shields.io/github/followers/ahmedyasser-swe?style=flat&logo=github&label=Followers" alt="Followers" /></a>
-</p>
-
-## About
-
-I'm a software engineering student at FCIS Mansoura, working toward backend development. I build web apps end to end, from the interface down to the data: React and Vite on the front, Supabase for Postgres and authentication, deployed on Vercel. I work with Node.js, Express, REST APIs and SQL on the backend, and I'm working through MongoDB, TypeScript and Docker next.
 
 ## Stack
 
