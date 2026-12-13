@@ -1,12 +1,14 @@
-# Ahmed Yasser Attia
+<h1 align="center">Hi, I'm Ahmed Yasser 👋</h1>
+
+<p align="center">
+  <b>Aspiring backend developer</b> · JavaScript · Node.js · Express<br>
+  Faculty of Computers and Information, Mansoura University, Egypt
+</p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=ahmedyasser-swe&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
   <a href="https://github.com/ahmedyasser-swe?tab=followers"><img src="https://img.shields.io/github/followers/ahmedyasser-swe?style=flat&logo=github&label=Followers" alt="Followers" /></a>
 </p>
-
-**Aspiring backend developer · JavaScript · Node.js · Express**<br>
-Faculty of Computers and Information, Mansoura University
 
 ## About
 
