@@ -39,15 +39,15 @@ I'm a software engineering student at FCIS Mansoura, working toward backend deve
 ## GitHub stats
 
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=ahmedyasser-swe&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170" alt="GitHub stats" />
+  <img src="https://github-trophies.vercel.app/?username=ahmedyasser-swe&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1&column=6" alt="GitHub trophies" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=ahmedyasser-swe&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Top languages" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=ahmedyasser-swe&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="175" alt="GitHub stats" /> <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=ahmedyasser-swe&layout=compact&theme=tokyonight&hide_border=true" height="175" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=ahmedyasser-swe&theme=tokyonight&hide_border=true" height="170" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=ahmedyasser-swe&theme=tokyonight&hide_border=true" height="175" alt="GitHub streak" />
 </p>
 
 ## Connect
