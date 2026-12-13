@@ -52,9 +52,6 @@ I'm a software engineering student at FCIS Mansoura, working toward backend deve
   <img src="https://streak-stats.demolab.com?user=ahmedyasser-swe&theme=radical&hide_border=true" height="175" alt="GitHub streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ahmedyasser-swe&theme=react-dark&hide_border=true&area=true" alt="GitHub activity graph" />
-</p>
 
 ## Connect
 
