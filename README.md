@@ -12,7 +12,7 @@
 
 ## About
 
-I'm a software engineering student at FCIS Mansoura, working toward backend development. I build web apps end to end, from the interface down to the data: React and Vite on the front, Supabase for Postgres and authentication, deployed on Vercel. I work with Node.js, Express, REST APIs and SQL on the backend, and I'm working through MongoDB, TypeScript and Docker next.
+I'm a software engineering student at FCIS Mansoura, working toward backend development. I build web apps end to end, from the interface down to the data: React and Vite on the front, Supabase for Postgres and authentication, deployed on Vercel. I work with Node.js, Express, REST APIs and SQL on the backend, and I'm working through MongoDB and Docker next.
 
 
 ## Stack
@@ -28,6 +28,10 @@ I'm a software engineering student at FCIS Mansoura, working toward backend deve
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST%20API-005571?style=flat-square&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
 
 ## Projects
 
@@ -41,11 +45,15 @@ I'm a software engineering student at FCIS Mansoura, working toward backend deve
 
 
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=ahmedyasser-swe&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="175" alt="GitHub stats" /> <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=ahmedyasser-swe&layout=compact&theme=tokyonight&hide_border=true" height="175" alt="Top languages" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=ahmedyasser-swe&show_icons=true&theme=radical&hide_border=true&count_private=true" height="175" alt="GitHub stats" /> <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=ahmedyasser-swe&layout=donut&theme=radical&hide_border=true" height="175" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=ahmedyasser-swe&theme=tokyonight&hide_border=true" height="175" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=ahmedyasser-swe&theme=radical&hide_border=true" height="175" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ahmedyasser-swe&theme=react-dark&hide_border=true&area=true" alt="GitHub activity graph" />
 </p>
 
 ## Connect
