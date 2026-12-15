@@ -5,6 +5,15 @@
   Faculty of Computers and Information, Mansoura University, Egypt
 </p>
 
+## 🚀 Projects
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| **[IRON TRACK](https://github.com/ahmedyasser-swe/Gym-Tracker-Pro)** · [live](https://gym-tracker-pro-eight.vercel.app) | Gym planner and set tracker that installs as an app. Accounts with password reset, a weekly plan or one of six ready-made splits, 42 exercises with animations cached offline, English and Arabic interface. | React, Vite, Supabase, PWA, Vercel |
+| **[STOCKIFY](https://github.com/ahmedyasser-swe/STOCKIFY)** · [live](https://stockify-ahmed.infinityfreeapp.com/) | Inventory management system for a small store: products, categories, suppliers, stock in and out, low-stock alerts and inventory value reports. PHP with PDO against MySQL, one page per screen, no framework. | PHP, MySQL, Bootstrap, XAMPP |
+| **Portfolio site** · [live](https://ahmedprotofolio.vercel.app/) | One page in English and Arabic that pulls my repositories from the GitHub API and shows their READMEs. | HTML, CSS, JavaScript, GitHub API |
+| **[GYM-AHMED-YASSER](https://github.com/ahmedyasser-swe/GYM-AHMED-YASSER)** · [live](https://gym-ahmed-yasser.vercel.app) | The first version of the same idea: my own two-day program in a single HTML file, weights saved in the browser. | HTML, CSS, JavaScript, LocalStorage |
+
 ## 👤 About me
 
 I build web apps end to end: React and Vite on the front, Supabase for Postgres and authentication, deployed on Vercel. On the backend I work with Node.js, Express, REST APIs and SQL, and I'm working through MongoDB and Docker next.
@@ -35,15 +44,6 @@ Right now my focus is backend development: Node.js and Express, REST APIs, and t
     <td><img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" height="30" alt="C#" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" height="30" alt="Python" /> <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" height="30" alt="PHP" /></td>
   </tr>
 </table>
-
-## 🚀 Projects
-
-| Project | What it is | Stack |
-| --- | --- | --- |
-| **[IRON TRACK](https://github.com/ahmedyasser-swe/Gym-Tracker-Pro)** · [live](https://gym-tracker-pro-eight.vercel.app) | Gym planner and set tracker that installs as an app. Accounts with password reset, a weekly plan or one of six ready-made splits, 42 exercises with animations cached offline, English and Arabic interface. | React, Vite, Supabase, PWA, Vercel |
-| **[GYM-AHMED-YASSER](https://github.com/ahmedyasser-swe/GYM-AHMED-YASSER)** · [live](https://gym-ahmed-yasser.vercel.app) | The first version of the same idea: my own two-day program in a single HTML file, weights saved in the browser. | HTML, CSS, JavaScript, LocalStorage |
-| **Portfolio site** · [live](https://ahmedprotofolio.vercel.app/) | One page in English and Arabic that pulls my repositories from the GitHub API and shows their READMEs. | HTML, CSS, JavaScript, GitHub API |
-| **[STOCKIFY](https://github.com/ahmedyasser-swe/STOCKIFY)** · [live](https://stockify-ahmed.infinityfreeapp.com/) | Inventory management system for a small store: products, categories, suppliers, stock in and out, low-stock alerts and inventory value reports. PHP with PDO against MySQL, one page per screen, no framework. | PHP, MySQL, Bootstrap, XAMPP |
 
 ## 📊 GitHub stats
 
