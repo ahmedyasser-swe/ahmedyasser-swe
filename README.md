@@ -27,7 +27,7 @@ Goal: become a backend developer, and keep shipping projects people actually use
 
 ## `stack`
 
-**stack**<br>
+**backend &amp; web**<br>
 <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img height="26" src="https://img.shields.io/badge/JavaScript-0a0708?style=flat-square&logo=javascript&logoColor=ff2b3d&labelColor=1a1012" alt="JavaScript"></a>
 <a href="https://nodejs.org"><img height="26" src="https://img.shields.io/badge/Node.js-0a0708?style=flat-square&logo=nodedotjs&logoColor=ff2b3d&labelColor=1a1012" alt="Node.js"></a>
 <a href="https://expressjs.com"><img height="26" src="https://img.shields.io/badge/Express-0a0708?style=flat-square&logo=express&logoColor=ff2b3d&labelColor=1a1012" alt="Express"></a>
