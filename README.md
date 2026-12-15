@@ -1,13 +1,13 @@
 <h1 align="center">Hi, I'm Ahmed Yasser 👋</h1>
 
 <p align="center">
-  <b>Aspiring backend developer</b> · JavaScript · Node.js · Express<br>
+  <b>Aspiring backend developer</b> · Node.js · Express<br>
   Faculty of Computers and Information, Mansoura University, Egypt
 </p>
 
 ## 👤 About me
 
-I'm a software engineering student at FCIS Mansoura, working toward backend development. I build web apps end to end, from the interface down to the data: React and Vite on the front, Supabase for Postgres and authentication, deployed on Vercel. I work with Node.js, Express, REST APIs and SQL on the backend, and I'm working through MongoDB and Docker next.
+I build web apps end to end: React and Vite on the front, Supabase for Postgres and authentication, deployed on Vercel. On the backend I work with Node.js, Express, REST APIs and SQL, and I'm working through MongoDB and Docker next.
 
 ## 🎯 Focus
 
