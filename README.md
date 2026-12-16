@@ -48,11 +48,11 @@ Right now my focus is backend development: Node.js and Express, REST APIs, and t
 ## 📊 GitHub stats
 
 <p align="center">
-  <img src="assets/languages-bars.svg" width="760" alt="Most used languages: JavaScript 63.2%, HTML 21.4%, CSS 15.4%" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=ahmedyasser-swe&show_icons=true&bg_color=0A0708&border_color=2A1013&title_color=FF3B4A&text_color=E8D6D6&icon_color=FF5560&border_radius=12&count_private=true&card_width=452" width="452" alt="GitHub stats" /> <img src="https://streak-stats.demolab.com?user=ahmedyasser-swe&background=0A0708&border=2A1013&stroke=FF3B4A&ring=FF3B4A&fire=FF3B4A&currStreakNum=FF3B4A&currStreakLabel=FF5560&sideNums=E8D6D6&sideLabels=E8D6D6&dates=8F6A6E&border_radius=12&card_width=304&card_height=195" width="304" alt="GitHub streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=ahmedyasser-swe&show_icons=true&bg_color=0A0708&border_color=2A1013&title_color=FF3B4A&text_color=E8D6D6&icon_color=FF5560&border_radius=12&count_private=true&card_width=452" width="452" alt="GitHub stats" /> <img src="https://streak-stats.demolab.com?user=ahmedyasser-swe&background=0A0708&border=2A1013&stroke=FF3B4A&ring=FF3B4A&fire=FF3B4A&currStreakNum=FF3B4A&currStreakLabel=FF5560&sideNums=E8D6D6&sideLabels=E8D6D6&dates=8F6A6E&border_radius=12&card_width=304&card_height=195" width="304" alt="GitHub streak" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=ahmedyasser-swe&layout=compact&langs_count=3&hide=php,hack&bg_color=0A0708&border_color=2A1013&title_color=FF3B4A&text_color=E8D6D6&border_radius=12&card_width=764&count_private=true" width="764" alt="Most used languages" />
 </p>
 
 ## 📬 Connect
