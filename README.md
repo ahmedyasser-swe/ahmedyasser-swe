@@ -48,11 +48,11 @@ Right now my focus is backend development: Node.js and Express, REST APIs, and t
 ## 📊 GitHub stats
 
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=ahmedyasser-swe&show_icons=true&theme=radical&border_radius=12&count_private=true" height="170" alt="GitHub stats" /> <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=ahmedyasser-swe&layout=donut&theme=radical&border_radius=12" height="170" alt="Top languages" />
+  <img src="assets/languages-bars.svg" width="760" alt="Most used languages: JavaScript 63.2%, HTML 21.4%, CSS 15.4%" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=ahmedyasser-swe&theme=radical&border_radius=12&card_width=1000" alt="GitHub streak" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=ahmedyasser-swe&show_icons=true&bg_color=0A0708&border_color=2A1013&title_color=FF3B4A&text_color=E8D6D6&icon_color=FF5560&border_radius=12&count_private=true&card_width=452" width="452" alt="GitHub stats" /> <img src="https://streak-stats.demolab.com?user=ahmedyasser-swe&background=0A0708&border=2A1013&stroke=FF3B4A&ring=FF3B4A&fire=FF3B4A&currStreakNum=FF3B4A&currStreakLabel=FF5560&sideNums=E8D6D6&sideLabels=E8D6D6&dates=8F6A6E&border_radius=12&card_width=304&card_height=195" width="304" alt="GitHub streak" />
 </p>
 
 ## 📬 Connect
