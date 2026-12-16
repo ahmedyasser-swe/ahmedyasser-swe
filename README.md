@@ -52,7 +52,7 @@ Right now my focus is backend development: Node.js and Express, REST APIs, and t
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=ahmedyasser-swe&layout=compact&langs_count=3&hide=php,hack&bg_color=0A0708&border_color=2A1013&title_color=FF3B4A&text_color=E8D6D6&border_radius=12&card_width=764&count_private=true" width="764" alt="Most used languages" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=ahmedyasser-swe&layout=compact&langs_count=3&hide=php,hack&bg_color=0A0708&border_color=2A1013&title_color=FF3B4A&text_color=E8D6D6&border_radius=12&card_width=759&count_private=true" width="759" alt="Most used languages" />
 </p>
 
 ## 📬 Connect
